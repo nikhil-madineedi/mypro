@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "nikhil@gmail.com",
+      "password": "admin123",
+      "name": "Nikhil",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "email": "surya@gmail.com",
+      "password": "surya123",
+      "name": "Surya",
+      "role": "user"
+    },
+    {
+      "id": "3",
+      "email": "rakshith@gmail.com",
+      "password": "mentor123",
+      "name": "Rakshith",
+      "role": "admin"
+    }
+  ],
+  "otp": []
+}
